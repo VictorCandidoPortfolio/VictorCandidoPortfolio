@@ -48,6 +48,6 @@ Quando não estou buildando um código ou estudando, você provavelmente vai me 
 
 <div align="center">
   <!-- Troque SEU_USUARIO_AQUI pelo seu nome de usuário do GitHub -->
-  <img src="https://github-readme-stats.vercel.app/api?username=VictorCandidoPortfolioI&show_icons=true&theme=gotham&include_all_commits=true&count_private=true" alt="Estatísticas do GitHub" height="180g" />
+  <img src="https://github-readme-stats.vercel.app/api?username=VictorCandidoPortfolio&show_icons=true&theme=gotham&include_all_commits=true&count_private=true" alt="Estatísticas do GitHub" height="180g" />
   <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=VictorCandidoPortfolio&layout=compact&theme=gotham" alt="Linguagens mais usadas" height="180" />
 </div>
